@@ -22,26 +22,26 @@ A full-stack project management and bug-tracking web application built with the 
 
 Frontend:
 
-React
+* React
 
-JavaScript
+* JavaScript
 
-CSS / Tailwind (or your preferred styling)
+* CSS / Tailwind (or your preferred styling)
 
 Backend:
 
 Node.js
 
-Express.js
+* Express.js
 
-MongoDB (via Mongoose)
+* MongoDB (via Mongoose)
 
-REST API
+* REST API
 
-JWT Authentication
+* JWT Authentication
 
 Additional Features:
 
-Role-based access control (Admin / Manager / Developer)
+* Role-based access control (Admin / Manager / Developer)
 
-Real-time updates for tickets/comments (optional with WebSockets)
+* Real-time updates for tickets/comments (optional with WebSockets)
