@@ -4,19 +4,19 @@ A full-stack project management and bug-tracking web application built with the 
 
 🌟 Features
 
-🔒 User Authentication – Secure sign up and login with JWT-based authentication.
+* 🔒 User Authentication – Secure sign up and login with JWT-based authentication.
 
-📂 Project Management – Create projects, assign members, and manage roles (Admin, Manager, Developer).
+* 📂 Project Management – Create projects, assign members, and manage roles (Admin, Manager, Developer).
 
-📝 Ticket Management – Create, update, assign, and close tickets with types (task, feature, bug) and priorities (low, medium, high, critical).
+* 📝 Ticket Management – Create, update, assign, and close tickets with types (task, feature, bug) and priorities (low, medium, high, critical).
 
-💬 Comments – Add threaded comments on tickets for collaboration and progress updates.
+* 💬 Comments – Add threaded comments on tickets for collaboration and progress updates.
 
-📊 Activity Logs – Track changes to tickets with automatic logs of status, assignee, priority, and other updates.
+* 📊 Activity Logs – Track changes to tickets with automatic logs of status, assignee, priority, and other updates.
 
-👥 Company & Team Management – Manage company members and project-specific members.
+* 👥 Company & Team Management – Manage company members and project-specific members.
 
-🏷️ Demo Mode – Pre-seeded demo users, projects, tickets, and comments for testing without affecting production data.
+* 🏷️ Demo Mode – Pre-seeded demo users, projects, tickets, and comments for testing without affecting production data.
 
 🛠️ Tech Stack
 
