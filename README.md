@@ -10,7 +10,7 @@ A full-stack project management and bug-tracking web application built with the 
 
 * 📝 Ticket Management – Create, update, assign, and close tickets with types (task, feature, bug) and priorities (low, medium, high, critical).
 
-* 💬 Comments – Add threaded comments on tickets for collaboration and progress updates.
+* 💬 Comments – Add comments on tickets for collaboration and progress updates.
 
 * 📊 Activity Logs – Track changes to tickets with automatic logs of status, assignee, priority, and other updates.
 
@@ -43,8 +43,6 @@ Backend:
 Additional Features:
 
 * Role-based access control (Admin / Manager / Developer)
-
-* Real-time updates for tickets/comments (optional with WebSockets)
 
 
 
