@@ -26,7 +26,7 @@ Frontend:
 
 * JavaScript
 
-* CSS / Tailwind (or your preferred styling)
+* CSS / Tailwind
 
 Backend:
 
